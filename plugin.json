@@ -1,0 +1,18 @@
+{
+  "name": "ai-3d-model-generator",
+  "displayName": "AI 3D Model Generator - Craft multi-view image-to-3D and text-to-3D prompts, topology specs, and PBR material briefs | Xây dựng đặc tả tạo mô hình 3D đa góc nhìn, cấu trúc lưới và vật liệu PBR chuẩn",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-3d-model-generator",
+  "homepage": "https://github.com/vbc-official/ai-3d-model-generator",
+  "description": "Craft multi-view image-to-3D and text-to-3D prompts, topology specs, and PBR material briefs. Xây dựng đặc tả tạo mô hình 3D đa góc nhìn, cấu trúc lưới và vật liệu PBR chuẩn. Target: 3D Artists, Game Devs, Product Designers / Thiết kế 3D, Lập trình game.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "When a game developer or product designer wants to generate a 3D asset using text-to-3D or image-to-3D AI tools",
+    "Khi lập trình viên game hoặc nhà thiết kế sản phẩm muốn tạo mô hình 3D từ mô tả chữ hoặc ảnh tham chiếu (Meshy, Tripo, Rodin)",
+    "When an AI-generated 3D mesh comes out melted, asymmetric, or missing back-view details because the input prompt lacked orthographic discipline"
+  ]
+}
