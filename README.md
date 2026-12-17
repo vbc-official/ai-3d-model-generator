@@ -46,6 +46,29 @@ Copy `skills/ai-3d-model-generator/` into `~/.gemini/config/skills/`, `~/.claude
 
 ---
 
+## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+
+1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-3d-model-generator/SKILL.md` and bilingual templates in `skills/ai-3d-model-generator/references/templates.md`.
+2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
+
+### Sample Prompts / Câu lệnh mẫu
+- *"When a game developer or product designer wants to generate a 3D asset using text-to-3D or image-to-3D AI tools"*
+- *"Khi lập trình viên game hoặc nhà thiết kế sản phẩm muốn tạo mô hình 3D từ mô tả chữ hoặc ảnh tham chiếu (Meshy, Tripo, Rodin)"*
+- *"When an AI-generated 3D mesh comes out melted, asymmetric, or missing back-view details because the input prompt lacked orthographic discipline"*
+
+## Multi-Language CLI Runners (`scripts/`)
+
+| Language | File | Sample Commands |
+| :--- | :--- | :--- |
+| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
+| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
+| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
+| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
+| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
+
+---
+
 ## License / Giấy phép
 
 Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
