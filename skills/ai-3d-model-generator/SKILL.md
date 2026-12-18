@@ -1,12 +1,7 @@
 ---
 name: ai-3d-model-generator
-description: "Craft multi-view image-to-3D and text-to-3D prompts, topology specs, and PBR material briefs. Xây dựng đặc tả tạo mô hình 3D đa góc nhìn, cấu trúc lưới và vật liệu PBR chuẩn."
-metadata:
-  title: "AI 3D Model Generator"
-  group: "Global Bilingual"
-  target_users: "3D Artists, Game Devs, Product Designers / Thiết kế 3D, Lập trình game"
-  menu_categories: ["Design", "Development"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI 3D Model Generator: Craft multi-view image-to-3D and text-to-3D prompts, topology specs, and PBR material briefs. Xây dựng đặc tả tạo mô hình 3D đa góc nhìn, cấu trúc lưới và vật liệu PBR chuẩn.
 ---
 
 # AI 3D Model Generator

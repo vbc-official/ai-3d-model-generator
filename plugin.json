@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-3d-model-generator",
-  "homepage": "https://github.com/vbc-official/ai-3d-model-generator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Craft multi-view image-to-3D and text-to-3D prompts, topology specs, and PBR material briefs. Xây dựng đặc tả tạo mô hình 3D đa góc nhìn, cấu trúc lưới và vật liệu PBR chuẩn. Target: 3D Artists, Game Devs, Product Designers / Thiết kế 3D, Lập trình game.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
